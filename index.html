@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO LIST APP</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1>TO-DO LIST</h1>
+        
+    </header>
+     <main>
+        <br>
+        <h2>Organize Your Daily Tasks📝</h2><br>
+        <hr><br>
+        <div id="taskSection">
+            <h2 id="TaskHeader">Task Manager</h2>
+            <label>Enter your task:</label>
+            <input type="text" id="taskInput" placeholder="Enter your task">
+            <button id="addTaskBtn">Add Task</button>
+            <button id="dltAllTaskBtn">Delete All Tasks</button>
+            <h3 id="alltaskHeader"></h3>
+            <ul id="allTasks"></ul>
+            <ul id="completedtasks"></ul>
+            <ul id="pendingTasks"></ul>
+            <p id="error"></p>
+        </div>
+        
+     </main>
+    <script src="script.js"></script>
+</body>
+</html>

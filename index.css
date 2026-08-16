@@ -1,0 +1,180 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+#TaskHeader{
+    text-align: center;
+    margin-top: 20px;
+    color: darkblue;
+}
+h2{
+    text-align: center;
+    margin-top: 20px;
+}
+#error{
+    font-weight: bold;
+    color: tomato;
+    margin-top: 15px;
+}
+
+#taskSection {
+    width: 90%; /* Makes it responsive */
+    max-width: 500px; /* Keeps the laptop view identical */
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    box-sizing: border-box; /* Ensures padding stays inside the width */
+}
+
+label{
+    font-size: 25px;
+}
+
+#taskInput{
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 2px solid gray;
+    margin-left: 10px;
+}
+
+#taskInput:focus{
+    outline: none;
+    border-color: royalblue;
+}
+
+#addTaskBtn{
+    padding: 10px;
+    width: 100px;
+    margin-left: 15px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+}
+
+#addTaskBtn:hover{
+    background-color: darkgreen;
+    cursor: pointer;
+}
+
+#addTaskBtn:active{
+    background-color: lightgreen;
+}
+
+#dltAllTaskBtn{
+    padding: 10px;
+    width: 140px;
+    margin-left: 10px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 8px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+
+#dltAllTaskBtn:hover{
+    background-color: darkred;
+    cursor: pointer;
+}
+
+#dltAllTaskBtn:active{
+    background-color: tomato;
+}
+
+#allTasks{
+    width: 100%;
+    margin: 20px auto;
+    padding: 0;
+}
+
+li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 12px;
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#dltTaskBtn{
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: tomato;
+    color: white;
+}
+
+#dltTaskBtn:hover{
+    background-color: darkred;
+    cursor: pointer;
+}
+
+#dltTaskBtn:active{
+    background-color: lightcoral;
+}
+
+#completedtasks,
+#pendingTasks{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* --- MOBILE RESPONSIVE STYLES --- */
+@media screen and (max-width: 600px) {
+    /* Stack the label on its own line */
+    label {
+        display: block;
+        font-size: 20px; 
+    }
+
+    
+    #taskInput {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 15px;
+        box-sizing: border-box;
+    }
+
+
+    #addTaskBtn, #dltAllTaskBtn {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 15px;
+        box-sizing: border-box;
+    }
+
+    
+    li {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    
+    #dltTaskBtn {
+        width: 100%;
+    }
+}
